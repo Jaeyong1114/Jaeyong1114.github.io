@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "학력"
-categories: jekyll update
+categories: education
 ---
 
 서일대학교 소프트웨어공학과 학사 (2016 ~ 2023)  

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Study"
-categories: jekyll update
+categories: study
 ---
 1) 숫자세기 앱 - LinearLayout UI를 이용한 간단 숫자 카운트 앱
 
@@ -21,7 +21,7 @@ categories: jekyll update
 
 3) 응급 의료정보 앱 - ConstraintLayout UI를 이용한 응급 의료정보 등록 및 확인 앱
 
-    UI - guidline, layer  , Style, RadioButton , CheckBox , Spinner , DatePicker 
+    UI - Guideline, layer  , Style, RadioButton , CheckBox , Spinner , DatePicker 
     Kotlin scope function with 사용, Intent를 이용한 화면전환
 
    [widgetPractice][widget]
@@ -48,7 +48,7 @@ categories: jekyll update
 
   6) 단어장 앱 - RecyclerView, Room을 이용한 단어장 관리 앱
 
-    UI - RecyclerView, Adpater, TextInputLayout, TextInputEditText, Chip Group , Chip , ConstraintLayout - Barrier
+    UI - RecyclerView, Adapter, TextInputLayout, TextInputEditText, Chip Group , Chip , ConstraintLayout - Barrier
 
     Android - Room 
 
@@ -59,7 +59,7 @@ categories: jekyll update
   
   7) 나만의 앨범 앱 - RecyclerView와 ListAdapter 을 이용한 갤러리 이미지 불러오기 앱
 
-    UI - RecyclerView , ListAdpater , ViewPager2 , Toolbar , selector
+    UI - RecyclerView , ListAdapter , ViewPager2 , Toolbar , selector
 
     Android - Permission , SAF , registerForActivityResult
 
@@ -70,7 +70,7 @@ categories: jekyll update
 
   8) 음악 재생 앱 - 백그라운드에서 음악 재생 앱
 
-    MediaPlayer , Foreground Service , Notification, BroadcastReciever
+    MediaPlayer , Foreground Service , Notification, BroadcastReceiver
 
 
   [musicplay][musicplay]
@@ -79,7 +79,7 @@ categories: jekyll update
 
    9) 웹툰 페이지 앱 - WebView,Fragment 사용한 서로 다른 웹툰 페이지 앱
 
-    WebView, ViewPager2 , TabLayout, SharedPreference, Dialog, Fragment
+    WebView, ViewPager2 , TabLayout, SharedPreferences, Dialog, Fragment
 
 
   [mywebtoon][mywebtoon]
@@ -95,7 +95,7 @@ categories: jekyll update
 
   --------------------------------------------------------------------------------------------------------------------------------------
 
-   11) 깃허브 레포지토리 검색 앱 - Retrofit과 Gtihub API 를 사용한 깃허브 유저 레포지토리 검색
+   11) 깃허브 레포지토리 검색 앱 - Retrofit과 GitHub API 를 사용한 깃허브 유저 레포지토리 검색
 
     Retrofit, Github Open API, RecyclerView, ListAdapter, Handler
 
@@ -118,13 +118,13 @@ categories: jekyll update
 
     Firebase Realtime Database , Firebase Authentication, Firebase Cloud Message
 
-    okHttp, RecyclerView, Notification
+    OkHttp, RecyclerView, Notification
 
   [chatAPP][chatAPP]
 
   --------------------------------------------------------------------------------------------------------------------------------------
 
-  13) 네이버 맛집 앱 - 네이버맵 API 를 이용한 맛집 검색
+  14) 네이버 맛집 앱 - 네이버맵 API 를 이용한 맛집 검색
 
     NaverMap, Naver Search Open API
 
@@ -134,7 +134,7 @@ categories: jekyll update
 
   --------------------------------------------------------------------------------------------------------------------------------------
 
-  14) 금융 서비스 UI 연습 앱 - 보안(셔플) 키패드 , 휴대폰 인증 UI 
+  15) 금융 서비스 UI 연습 앱 - 보안(셔플) 키패드 , 휴대폰 인증 UI 
 
     GridLayout, DataBinding, BindingAdapter , Regular Expression, TextInputLayout 
 
@@ -144,9 +144,9 @@ categories: jekyll update
 
   --------------------------------------------------------------------------------------------------------------------------------------
 
-  15) 랜덤 이미지 앱 - 랜덤이미지 띄우기(MVC,MVP,MVVM 패턴 연습) 
+  16) 랜덤 이미지 앱 - 랜덤이미지 띄우기(MVC,MVP,MVVM 패턴 연습) 
 
-    Rxjava, Retrofit, Databinding, BindingAdapter , Open API  
+    RxJava, Retrofit, DataBinding, BindingAdapter , Open API  
 
     
 

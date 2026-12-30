@@ -1,9 +1,8 @@
 ---
 layout: post
 title:  "Contact"
-categories: jekyll update
+categories: contact
 ---
   
 
-Phone : 010-8386-4856  
 E-Mail : ajfnwodyd3@naver.com  

@@ -15,7 +15,7 @@ $leftWidth: 220px;
 }
 
 body {
-  font-family: "Raleway", sans-serif;
+  font-family: "Raleway", "Noto Sans KR", sans-serif;
   font-size: 16px;
   line-height: 1.2em;
   margin: 0;
@@ -243,10 +243,22 @@ main {
   padding-left: 30px;
 }
 .post {
-  font-family: "Merriweather", sans-serif;
-  font-weight: 300;
+  font-family: "Merriweather", "Noto Sans KR", sans-serif;
+  font-weight: 400;
   color: #222;
   line-height: 1.9em;
+  hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+  }
+  pre,
+  pre code {
+    @media screen and (max-width: $mobileW) {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+  }
   p {
     margin-top: 10px;
   }
